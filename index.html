@@ -3,38 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>東方風能 (7786) 價值監控儀表板 - Mr. Freeman</title>
+    <title>7786 東方風能 vs SUBC.OL Subsea 7 價值全景監控 - Mr. Freeman</title>
     <style>
-        :root { --primary: #c0392b; --dark: #2c3e50; --bg: #f4f7f6; --success: #27ae60; }
-        body { font-family: "PingFang TC", "Microsoft JhengHei", sans-serif; background: var(--bg); margin: 0; padding: 20px; color: #333; }
-        .container { max-width: 1000px; margin: auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
-        h1 { color: var(--primary); border-left: 6px solid var(--primary); padding-left: 15px; margin-bottom: 5px; }
-        .quote { font-style: italic; color: #7f8c8d; margin-bottom: 30px; }
+        :root {
+            --bg-dark: #121418;
+            --bg-card: #1c2026;
+            --text-primary: #e0e6ed;
+            --text-secondary: #95a5a6;
+            --primary: #e74c3c; /* 赤紅 - 警示與核心 */
+            --success: #2ecc71; /* 翠綠 - 狂牛 */
+            --warning: #f39c12; /* 琥珀 - 國際標竿 */
+            --border: #2c3e50;
+        }
+        body { font-family: "SF Mono", "PingFang TC", "Microsoft JhengHei", monospace; background: var(--bg-dark); margin: 0; padding: 20px; color: var(--text-primary); }
+        .container { max-width: 1100px; margin: auto; background: var(--bg-card); padding: 40px; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); border: 1px solid var(--border); }
+        h1 { color: var(--primary); border-left: 6px solid var(--primary); padding-left: 15px; margin-bottom: 5px; font-size: 2em; }
+        .quote { font-style: italic; color: var(--text-secondary); margin-bottom: 30px; font-size: 0.95em; }
         
-        .grid { display: grid; grid-template-columns: 2fr 1fr; gap: 30px; margin-bottom: 30px; }
-        table { width: 100%; border-collapse: collapse; background: white; }
-        th { background: var(--dark); color: white; padding: 15px; text-align: left; }
-        td { padding: 12px 15px; border-bottom: 1px solid #eee; }
-        tr:hover { background-color: #fff9f9; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 30px; }
+        .card { background: rgba(255,255,255,0.03); border-radius: 8px; padding: 25px; border: 1px solid var(--border); }
+        h3 { color: var(--text-primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-top: 0; }
+        
+        table { width: 100%; border-collapse: collapse; background: transparent; }
+        th { background: rgba(0,0,0,0.2); color: var(--text-primary); padding: 15px; text-align: left; border-bottom: 2px solid var(--border); }
+        td { padding: 12px 15px; border-bottom: 1px solid var(--border); color: var(--text-secondary); }
+        tr:hover td { color: var(--text-primary); background: rgba(255,255,255,0.02); }
 
         .tag { padding: 4px 8px; border-radius: 4px; font-size: 0.85em; font-weight: bold; }
-        .tag-actual { background: #ebf5fb; color: #2980b9; }
-        .tag-bull { background: #eafaf1; color: var(--success); }
-        .tag-bear { background: #fdedec; color: var(--primary); }
+        .tag-actual { background: rgba(52,152,219,0.15); color: #3498db; }
+        .tag-bull { background: rgba(46,204,113,0.15); color: var(--success); }
+        .tag-bear { background: rgba(231,76,60,0.15); color: var(--primary); }
+        .tag-intl { background: rgba(243,156,18,0.15); color: var(--warning); }
 
-        .highlight { font-weight: bold; color: var(--primary); }
-        .info-card { background: #f8f9fa; border-radius: 10px; padding: 20px; border-top: 4px solid var(--dark); }
-        .footer { margin-top: 30px; font-size: 0.85em; color: #95a5a6; border-top: 1px solid #eee; padding-top: 20px; }
+        .highlight-value { font-weight: bold; color: var(--text-primary); }
+        .footer { margin-top: 30px; font-size: 0.85em; color: var(--text-secondary); border-top: 1px solid var(--border); padding-top: 20px; line-height: 1.6; }
+        
+        @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>🚢 東方風能 (7786) 價值全景監控</h1>
-        <p class="quote">「價格是影子，價值是身體。別被夕陽下拉長的影子騙了你的眼睛。」 —— Mr. Freeman</p>
+        <h1>TERMINAL: 7786 vs SUBC.OL</h1>
+        <p class="quote">「在黑暗中觀察数据的律動，不受雜訊干擾。」 —— Mr. Freeman</p>
 
         <div class="grid">
-            <div class="main-table">
-                <h3>📊 115 年度估值對照 (2026 預測)</h3>
+            <div class="card">
+                <h3>📊 7786 東方風能 (TWD) - 115 估值監控</h3>
                 <table>
                     <thead>
                         <tr>
@@ -47,49 +61,73 @@
                     <tbody>
                         <tr class="tag-actual">
                             <td><span class="tag tag-actual">去年實績</span> 114年</td>
-                            <td>11.11</td>
+                            <td class="highlight-value">11.11</td>
                             <td>$137 - $170</td>
-                            <td>12.3x - 15.3x</td>
+                            <td>12.3x</td>
                         </tr>
                         <tr>
                             <td><span class="tag tag-bull">115 狂牛</span></td>
-                            <td class="status-bull">15.0</td>
-                            <td class="status-bull">$225</td>
+                            <td class="status-bull" style="color: var(--success);">15.0</td>
+                            <td class="status-bull" style="color: var(--success);">$225</td>
                             <td>15.0x</td>
                         </tr>
-                        <tr style="background: #fdfefe;">
+                        <tr style="background: rgba(255,255,255,0.01);">
                             <td><strong>115 基本 (現況)</strong></td>
-                            <td><strong>12.0</strong></td>
-                            <td><strong>$132 - $144</strong></td>
+                            <td class="highlight-value">12.0</td>
+                            <td class="highlight-value">$132 - $144</td>
                             <td>11.5x</td>
                         </tr>
                         <tr>
                             <td><span class="tag tag-bear">115 病熊</span></td>
-                            <td class="status-bear">9.0</td>
-                            <td class="status-bear">$81 - $90</td>
+                            <td class="status-bear" style="color: var(--primary);">9.0</td>
+                            <td class="status-bear" style="color: var(--primary);">$81 - $90</td>
                             <td>9.0x</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
 
-            <div class="info-card">
-                <h3>🌍 國際標竿對比</h3>
-                <p><strong>Subsea 7 (SUBC.OL)</strong></p>
-                <ul>
-                    <li>P/E: 14 ~ 18x</li>
-                    <li>P/B: 1.5 ~ 1.8x</li>
-                </ul>
-                <p class="note">⚠️ 東方風能 P/B 目前為 <span class="highlight">2.44x</span>，若成長率 YoY < 10%，股價將回測 $100 以下。</p>
+            <div class="card">
+                <h3>🌍 SUBC.OL Subsea 7 (USD) - 國際標竿</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>指標</th>
+                            <th>當前值</th>
+                            <th> Mr. Freeman 點評</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>EPS (114 Est.)</td>
+                            <td class="highlight-value">~1.39</td>
+                            <td>全球海工之王。</td>
+                        </tr>
+                        <tr>
+                            <td>P/E (本益比)</td>
+                            <td style="color: var(--warning);">14 ~ 18x</td>
+                            <td>成熟估值天花板。</td>
+                        </tr>
+                        <tr>
+                            <td>P/B (股價淨值比)</td>
+                            <td style="color: var(--warning);">1.5 ~ 1.8x</td>
+                            <td>7786 目前高達 <span class="highlight-value">2.44x</span>，泡沫警示。</td>
+                        </tr>
+                        <tr>
+                            <td>YoY 成長率</td>
+                            <td class="highlight-value">> 15%</td>
+                            <td>7786 當前 YoY 僅 <span class="highlight-value">0.16%</span>。</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </div>
 
         <div class="footer">
-            <strong>🔑 監控日曆：</strong><br>
-            • <b>04/10</b>：3 月營收公告（基本劇本門檻：8 億）<br>
-            • <b>10/15</b>：離岸風電 3.3 期選商公告（政策利多/利空確認點）<br>
-            <br>
-            <i>資料來源：Freeman 114年審計報告分析邏輯。</i>
+            <strong>🔑 監控邏輯與日曆：</strong><br>
+            • **04/10**：3 月營收公告。若 YoY < 5%，估值應下修至 10 倍 P/E ($120 元以下)。<br>
+            • **10/15**：離岸風電 3.3 期選商。國產化若鬆綁，7786 的 P/B 需向 1.8x 看齊。<br>
+            • 資料參考：Freeman 114年審計報告分析邏輯。
         </div>
     </div>
 </body>
